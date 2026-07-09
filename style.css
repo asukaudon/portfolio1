@@ -1,0 +1,50 @@
+html{
+    scroll-behavior: smooth;
+}
+#top{
+    background-image: url(top.jpg);
+    background-size: cover;
+}
+#works{
+    background-color: khaki;
+}
+#contact{
+    background-color: aquamarine;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+section{
+    width: 100vw;
+    height: 100vh;
+}
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+a{
+    display: block;
+    text-decoration: none;
+    color: #333;
+    padding: 20px;
+}
+a:hover{
+    background-color: #333;
+    color: aliceblue;
+}
+.photo{
+    width: 200px;
+    height: 200px;
+    background-color: lightsalmon;
+    margin: 10px;
+}
+.photoBox{
+    display: flex;
+    flex-wrap: wrap;
+}
+.contactBox{
+    width: 400px;
+    height: 400px;
+    background-color: aliceblue;
+}
